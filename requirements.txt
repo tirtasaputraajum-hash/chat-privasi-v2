@@ -1,0 +1,4 @@
+Flask==3.1.0
+Flask-SocketIO==5.4.1
+eventlet==0.36.1
+gunicorn==23.0.0
